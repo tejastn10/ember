@@ -37,4 +37,4 @@ class Crux {
 const CruxSchema = SchemaFactory.createForClass(Crux);
 type CruxDocument = HydratedDocument<Crux>;
 
-export { Crux, CruxSchema, type CruxDocument };
+export { Crux, type CruxDocument, CruxSchema };
