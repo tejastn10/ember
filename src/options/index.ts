@@ -7,11 +7,11 @@ import { SwaggerOptions } from "./swagger.options";
 import { VersioningOptions } from "./version.options";
 
 export {
-	NestOptions,
 	CorsOptions,
 	HelmetOptions,
-	SwaggerOptions,
-	VersioningOptions,
-	ValidationPipeOptions,
+	NestOptions,
 	RequestMiddlewareOptions,
+	SwaggerOptions,
+	ValidationPipeOptions,
+	VersioningOptions,
 };

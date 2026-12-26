@@ -100,4 +100,4 @@ enum ResponseMessage {
 	HTTP_VERSION_NOT_SUPPORTED = "HTTP Version Not Supported",
 }
 
-export { ResponseStatus, ResponseMessage };
+export { ResponseMessage, ResponseStatus };
